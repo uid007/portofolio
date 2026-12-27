@@ -188,6 +188,16 @@ nav {
     margin-left: 1rem;
 }
 
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cta-buttons .btn-secondary {
+    margin-left: 0;
+}
+
 .btn-secondary:hover {
     background: var(--primary);
     color: var(--bg-dark);
