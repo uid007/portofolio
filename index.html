@@ -114,16 +114,25 @@
                             <div class="skills-tags-cloud">
                                 <span class="tech-pill laravel">Laravel</span>
                                 <span class="tech-pill react">React</span>
+                                <span class="tech-pill react-native">React Native</span>
+                                <span class="tech-pill expo">Expo</span>
                                 <span class="tech-pill node">Node.js</span>
                                 <span class="tech-pill next">Next.js</span>
+                                <span class="tech-pill fastapi">FastAPI</span>
                                 <span class="tech-pill kotlin">Kotlin</span>
                                 <span class="tech-pill swift">Swift</span>
                                 <span class="tech-pill php">PHP</span>
                                 <span class="tech-pill go">Go</span>
                                 <span class="tech-pill python">Python</span>
                                 <span class="tech-pill js">JavaScript</span>
+                                <span class="tech-pill ts">TypeScript</span>
                                 <span class="tech-pill css">CSS3</span>
+                                <span class="tech-pill tailwind">Tailwind CSS</span>
                                 <span class="tech-pill gatsby">Gatsby</span>
+                                <span class="tech-pill postgres">PostgreSQL</span>
+                                <span class="tech-pill mysql">MySQL</span>
+                                <span class="tech-pill pwa">PWA</span>
+                                <span class="tech-pill openai">OpenAI API</span>
                             </div>
                         </div>
                     </div>
@@ -141,11 +150,13 @@
                         <h4>Sdn 04 Payakumbuh</h4>
                         <p class="edu-status-graduate">Graduated</p>
                     </div>
+                    <!-- Hidden (dropout)
                     <div class="edu-item">
                         <span class="edu-year">2011 - 2012</span>
                         <h4>SMP IT Insan Cendikia Boarding School</h4>
                         <p class="edu-status-dropout">Dropout</p>
                     </div>
+                    -->
                     <div class="edu-item">
                         <span class="edu-year">2012 - 2013</span>
                         <h4>Ma'had Islamy</h4>
@@ -162,16 +173,22 @@
                         <h4>Ma'had Islamy</h4>
                         <p class="edu-status-graduate">Graduate</p>
                     </div>
+                    <!-- Hidden (dropout)
                     <div class="edu-item">
                         <span class="edu-year">2016 - 2017</span>
                         <h4>Pondok Pesantren Darusy Syahadah</h4>
                         <p class="edu-status-dropout">Dropout</p>
                     </div>
+                    -->
                     <div class="edu-item">
                         <span class="edu-year">2017</span>
                         <h4>SMK IDN Boarding Jonggol</h4>
-                        <p class="edu-status-dropout">Dropout</p>
                         <p>Specialized in Software Development and Modern Web Technologies.</p>
+                    </div>
+                    <div class="edu-item">
+                        <span class="edu-year">2017 - Present</span>
+                        <h4>Autodidact</h4>
+                        <p>Self-taught across the full Technical Arsenal</p>
                     </div>
                 </div>
             </div>
@@ -209,18 +226,82 @@
         <section id="projects" class="section">
             <div class="container">
                 <h2 class="section-title">Project Experience</h2>
+                <h3 class="sub-title">Live Projects</h3>
                 <div class="projects-grid">
-                    <div class="project-card clickable" data-project="bizbot" data-count="6"
+                    <div class="project-card clickable highlight" data-project="udakids" data-count="2"
+                        style="background-image: url('assets/projects/udakids/screenshot_1.png');">
+                        <div class="project-overlay"></div>
+                        <span class="highlight-badge">★ Highlight</span>
+                        <div class="project-info">
+                            <h3>UdaKids</h3>
+                            <p>Offline-ready learning PWA for kids: coding puzzles with Momo the robot, practice
+                                exercises, olympiad prep, and real-time facilitator dashboards.</p>
+                            <span class="tag">React</span><span class="tag">PWA</span><span
+                                class="tag">PostgreSQL</span><a class="tag" href="https://udakids.com/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-card clickable highlight" data-project="udaklipviral" data-count="2"
+                        style="background-image: url('assets/projects/udaklipviral/screenshot_1.png');">
+                        <div class="project-overlay"></div>
+                        <span class="highlight-badge">★ Highlight</span>
+                        <div class="project-info">
+                            <h3>UdaKlipViral</h3>
+                            <p>AI video clipper that turns long videos into scored, subtitled 9:16 clips, plus 3D
+                                story animation from a single idea.</p>
+                            <span class="tag">Next.js</span><span class="tag">FastAPI</span><span
+                                class="tag">OpenAI</span><a class="tag" href="https://udaklipviral.com/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-card clickable highlight" data-project="bizbot" data-count="6"
                         style="background-image: url('assets/projects/bizbot/screenshot_1.png');">
                         <div class="project-overlay"></div>
+                        <span class="highlight-badge">★ Highlight</span>
                         <div class="project-info">
                             <h3>Bizbot</h3>
                             <p>WhatsApp chatbot creation & management app with Meta Pixel tracking and campaign
                                 broadcasting.</p>
                             <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">Meta
-                                Pixel</span>
+                                Pixel</span><a class="tag" href="https://bizbot.bizbot360.com/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
                         </div>
                     </div>
+                    <div class="project-card clickable" data-project="neo_fluid" data-count="2"
+                        style="background-image: url('assets/projects/neo_fluid/screenshot_1.png');">
+                        <div class="project-overlay"></div>
+                        <div class="project-info">
+                            <h3>NeoFluid</h3>
+                            <p>Offline-first fluid-balance tracker for newborns with a stoma, with family sync,
+                                medicine stock, reminders, and doctor reports.</p>
+                            <span class="tag">Expo</span><span class="tag">React Native</span><span
+                                class="tag">Laravel</span><a class="tag" href="https://neo-fluid.udadev.com/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-card clickable" data-project="moolah" data-count="2"
+                        style="background-image: url('assets/projects/moolah/screenshot_1.png');">
+                        <div class="project-overlay"></div>
+                        <div class="project-info">
+                            <h3>Moolah</h3>
+                            <p>Personal money management Progressive Web App (PWA).</p>
+                            <span class="tag">PWA</span><span class="tag">JS</span><a class="tag" href="https://moolah.udadev.com/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-card clickable" data-project="manga_history_bridge" data-count="2"
+                        style="background-image: url('assets/projects/manga_history_bridge/screenshot_1.png');">
+                        <div class="project-overlay"></div>
+                        <div class="project-info">
+                            <h3>Manga History Bridge</h3>
+                            <p>A browser extension for tracking manga reading history across multiple platforms.</p>
+                            <span class="tag">JS</span><span class="tag">Browser Ext</span><a class="tag" href="https://addons.mozilla.org/en-US/firefox/addon/manga-history-bridge/"
+                                target="_blank" rel="noopener" onclick="event.stopPropagation()">Live ↗</a>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="sub-title">Other Projects</h3>
+                <div class="projects-grid">
                     <div class="project-card clickable" data-project="dikopsa" data-count="2"
                         style="background-image: url('assets/projects/dikopsa/screenshot_1.png');">
                         <div class="project-overlay"></div>
@@ -256,24 +337,6 @@
                             <h3>Malaundry</h3>
                             <p>A complete laundry management system built for efficiency and scale.</p>
                             <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Ajax</span>
-                        </div>
-                    </div>
-                    <div class="project-card clickable" data-project="manga_history_bridge" data-count="2"
-                        style="background-image: url('assets/projects/manga_history_bridge/screenshot_1.png');">
-                        <div class="project-overlay"></div>
-                        <div class="project-info">
-                            <h3>Manga History Bridge</h3>
-                            <p>A browser extension for tracking manga reading history across multiple platforms.</p>
-                            <span class="tag">JS</span><span class="tag">Browser Ext</span>
-                        </div>
-                    </div>
-                    <div class="project-card clickable" data-project="moolah" data-count="2"
-                        style="background-image: url('assets/projects/moolah/screenshot_1.png');">
-                        <div class="project-overlay"></div>
-                        <div class="project-info">
-                            <h3>Moolah</h3>
-                            <p>Personal money management Progressive Web App (PWA).</p>
-                            <span class="tag">PWA</span><span class="tag">JS</span>
                         </div>
                     </div>
                     <div class="project-card clickable" data-project="nommia" data-count="2"

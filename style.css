@@ -587,6 +587,24 @@ nav {
     z-index: 2;
 }
 
+.project-card.highlight {
+    border: 2px solid var(--primary);
+    box-shadow: 0 0 24px rgba(134, 206, 203, 0.25);
+}
+
+.highlight-badge {
+    position: absolute;
+    top: 1.2rem;
+    left: 1.2rem;
+    z-index: 2;
+    background: var(--primary);
+    color: #1f2326;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+}
+
 .project-card h3 {
     color: var(--white);
     margin-bottom: 0.8rem;
@@ -607,6 +625,7 @@ nav {
     padding: 0.3rem 0.8rem;
     border-radius: 20px;
     margin-right: 0.5rem;
+    white-space: nowrap;
 }
 
 /* Books Section */
